@@ -4,7 +4,7 @@ My name is Ylan, also known as Hikari.
 
 I'm a 21 years old french madman (pleonasm) with a computer science degree and ADHD.
 
-You can contact me on my email address: [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=for-the-badge)](mailto:hikariylandev@gmail.com) 
+You can contact me on my email address: [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=for-the-badge)](mailto:hikariylandev@gmail.com)
 
 Or on Discord, where I'm mostly active: [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=fff&style=for-the-badge)](https://discord.com/users/387634828247564299)
 
@@ -52,4 +52,4 @@ Or on Discord, where I'm mostly active: [![Discord](https://img.shields.io/badge
 - **Misc** :
 ![JSON](https://img.shields.io/badge/JSON-5E5C5C.svg?style=for-the-badge&logo=json&logoColor=white) (For Minecraft datapacks & resourcepacks)
 
-![Statistiques Github](https://github-readme-stats-fast.vercel.app/api/top-langs?username=hikariylan&layout=compact&langs_count=8&card_width=320)  
+![Statistiques Github](https://github-readme-stats-fast.vercel.app/api/top-langs?username=hikariylan&layout=compact&langs_count=8&card_width=320)
