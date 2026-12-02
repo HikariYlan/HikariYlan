@@ -23,13 +23,12 @@ Or on Discord, where I'm mostly active: [![Discord](https://img.shields.io/badge
 ![NodeJS](https://img.shields.io/badge/NODE.JS-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/EXPRESS.JS-000000.svg?style=for-the-badge&logo=express&logoColor=white)
 ![Symfony](https://img.shields.io/badge/SYMFONY-000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-![Discord.js](https://img.shields.io/badge/DISCORD.JS-5865F2?style=for-the-badge&logo=discorddotjs&logoColor=white)
 ![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 
 - **Databases** :
 ![MySQL](https://img.shields.io/badge/MYSQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MARIADB-003545.svg?style=for-the-badge&logo=mariadb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/POSTGRESQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
 - **DevOps** :
 ![Git](https://img.shields.io/badge/GIT-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
